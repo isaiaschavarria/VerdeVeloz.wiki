@@ -1,1 +1,7 @@
-# 📚 Especificación de Requerimientos: Proyecto VerdeVeloz
+# Verde Veloz
+
+# Mision
+
+# Vision
+
+# Equipo
