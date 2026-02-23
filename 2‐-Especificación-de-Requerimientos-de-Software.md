@@ -1,23 +1,24 @@
-1. # Introducción
-2. # Propósito
-3. # Ámbito del Sistema
-3.1. ## Descripción de la industria y del cliente
-3.2. ## Problema a Resolver
-3.3. ## Objetivos primarios
-3.4. ## Objetivos secundarios
-3.5. ## Restricciones o limitaciones del sistema
-4. # Definiciones o Acrónimos
-5. # Referencias
+# 1. Introducción
+# 2. Propósito
+# 3. Ámbito del Sistema
 
-6. # Perspectiva del Producto
-6.1. ## Requerimientos
+## 3.1. Descripción de la industria y del cliente
+## 3.2. Problema a resolver
+## 3.3. Objetivos primarios
+## 3.4. Objetivos secundarios
+## 3.5. Restricciones o limitaciones del sistema
 
-6.1.1 ### 💰 Módulo: Programa de Fidelización "Eco-Bono"
+# 4. Definiciones o Acrónimos
+# 5. Referencias
 
-## 1. Descripción
+# 6. Perspectiva del Producto
+
+## 6.1. Requerimientos
+### 6.1.1. 💰 Módulo: Programa de Fidelización "Eco-Bono"
+### Descripción
 Módulo orientado al cliente final con el objetivo de incentivar comportamientos de compra sostenibles mediante un sistema de recompensas y gamificación.
 
-## 2. Especificación de Requerimientos
+### 6.1.2. Especificación de Requerimientos
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 | :--- | :--- | :--- | :--- |
