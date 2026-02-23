@@ -1,3 +1,17 @@
+* # Introducción
+* # Propósito
+* # Ámbito del Sistema
+* ## Descripción de la industria y del cliente
+* ## Problema a Resolver
+* ## Objetivos primarios
+* ## Objetivos secundarios
+* ## Restricciones o limitaciones del sistema
+* # Definiciones o Acrónimos
+* # Referencias
+
+* # Perspectiva del Producto
+## Requerimientos
+
 # 💰 Módulo: Programa de Fidelización "Eco-Bono"
 
 ## 1. Descripción
