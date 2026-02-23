@@ -18,7 +18,7 @@
 ### Descripción
 Módulo orientado al cliente final con el objetivo de incentivar comportamientos de compra sostenibles mediante un sistema de recompensas y gamificación.
 
-### 6.1.2. Especificación de Requerimientos
+### Especificación de Requerimientos
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 | :--- | :--- | :--- | :--- |
@@ -26,18 +26,15 @@ Módulo orientado al cliente final con el objetivo de incentivar comportamientos
 | **REQ-BON-02** | **Gestión de Billetera** | El sistema debe mantener un ledger (libro contable) de puntos por usuario. Los puntos deben tener una fecha de caducidad de 12 meses tras su emisión. | Media |
 | **REQ-BON-03** | **Redención en Checkout** | Integración con la pasarela de pagos para aplicar descuentos basados en puntos. Debe validar que el usuario posea el saldo suficiente antes de procesar el pago. | Alta |
 
-## 3. Seguridad del Módulo
+### Seguridad del Módulo
 * **REQ-SEC-BON-01 (No Repudio):** Cada redención de puntos debe generar un log con la dirección IP y el ID de sesión del usuario para auditorías en caso de reclamos por fraude.
 
-## 4. Referencias (APA)
-* Doe, J. (2023). *Gamificación y Sostenibilidad: Incentivos verdes en el e-commerce*. Software Insights Journal.
+### 6.1.2. 🚚 Módulo: Logística y Cálculo de Emisiones
 
-# 🚚 Módulo: Logística y Cálculo de Emisiones
-
-## 1. Descripción
+### Descripción
 Este módulo es el núcleo del sistema. Se encarga de la inteligencia detrás de la asignación de vehículos y la medición del impacto ambiental de cada trayecto.
 
-## 2. Especificación de Requerimientos
+### Especificación de Requerimientos
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 | :--- | :--- | :--- | :--- |
@@ -45,18 +42,16 @@ Este módulo es el núcleo del sistema. Se encarga de la inteligencia detrás de
 | **REQ-LOG-02** | **Despacho Automatizado** | Motor de reglas que selecciona el vehículo con el menor Factor de Emisión disponible. Debe validar que la carga no exceda el 90% de la capacidad nominal del vehículo para optimizar el consumo. | Alta |
 | **REQ-LOG-03** | **Monitoreo de Batería** | Interfaz en tiempo real que impide la asignación de rutas cuya distancia de ida y vuelta supere el 80% de la autonomía restante del vehículo eléctrico. | Media |
 
-## 3. Seguridad del Módulo
+## Seguridad del Módulo
 * **REQ-SEC-LOG-01 (Integridad):** Las lecturas del odómetro digital y GPS deben firmarse digitalmente por el dispositivo del repartidor para evitar la manipulación de kilómetros recorridos.
 
-## 4. Referencias (APA)
-* Ministerio de Transporte. (2025). *Guía de factores de emisión para vehículos eléctricos y de combustión*. Imprenta Nacional.
 
-# 📊 Módulo: Reportes y Cumplimiento Legal
+### 6.1.3.  📊 Módulo: Reportes y Cumplimiento Legal
 
-## 1. Descripción
+### Descripción
 Genera la evidencia necesaria para que la empresa y los clientes puedan certificar sus ahorros de carbono ante entidades gubernamentales.
 
-## 2. Especificación de Requerimientos
+### Especificación de Requerimientos
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 | :--- | :--- | :--- | :--- |
@@ -64,8 +59,5 @@ Genera la evidencia necesaria para que la empresa y los clientes puedan certific
 | **REQ-REP-02** | **Dashboard Gubernamental** | Panel consolidado para administradores que exporta datos mensuales en formato .CSV y .JSON compatibles con la plataforma del Ministerio de Ambiente. | Baja |
 | **REQ-REP-03** | **Visualización de Impacto** | Componente visual (gráficas) que muestra al usuario su "Bosque Virtual": el número de árboles equivalentes al carbono que ha ahorrado. | Media |
 
-## 3. Seguridad del Módulo
+### Seguridad del Módulo
 * **REQ-SEC-REP-01 (Privacidad):** Los reportes exportados deben anonimizar los datos personales de los clientes, mostrando únicamente ID internos y métricas ambientales.
-
-## 4. Referencias (APA)
-* International Organization for Standardization. (2018). *ISO 14064-1: Inventarios de gases de efecto invernadero*.
