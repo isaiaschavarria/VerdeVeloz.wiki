@@ -1,8 +1,9 @@
 # 1. Introducción
-<div style="page-break-after: always;"></div>
+
+# Tabla de contenidos
+ 2. Propósito (#2. Propósito)
 
 # 2. Propósito
-<div style="page-break-after: always;"></div>
 
 # 3. Ámbito del Sistema
 
