@@ -1,7 +1,9 @@
 # 1. Introducción
 <div style="page-break-after: always;"></div>
+
 # 2. Propósito
 <div style="page-break-after: always;"></div>
+
 # 3. Ámbito del Sistema
 
 ## 3.1. Descripción de la industria y del cliente
