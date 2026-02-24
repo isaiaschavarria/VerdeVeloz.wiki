@@ -1,8 +1,8 @@
 # 1. Introducción
 
 # Tabla de contenidos
-  [2. Propósito](#2-propósito)
-  [3. Ámbito del Sistema](#3-ámbito-del-sistema)
+[2. Propósito](#2-propósito)
+[3. Ámbito del Sistema](#3-ámbito-del-sistema)
     * [3.1. Descripción de la industria y del cliente](#31-descripción-de-la-industria-y-del-cliente)
     * [3.2. Problema a resolver](#32-problema-a-resolver)
     * [3.3. Objetivos primarios](#33-objetivos-primarios)
