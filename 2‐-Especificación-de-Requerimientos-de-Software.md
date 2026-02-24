@@ -9,10 +9,11 @@
     * [3.4. Objetivos secundarios](#34-objetivos-secundarios)
     * [3.5. Restricciones o limitaciones del sistema](#35-restricciones-o-limitaciones-del-sistema)
 
+<p></p>
 # 2. Propósito
-
+<p></p>
 # 3. Ámbito del Sistema
-
+<p></p>
 ## 3.1. Descripción de la industria y del cliente
 ## 3.2. Problema a resolver
 ## 3.3. Objetivos primarios
