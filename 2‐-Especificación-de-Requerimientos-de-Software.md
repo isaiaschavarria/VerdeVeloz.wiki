@@ -15,9 +15,17 @@
 # 3. Ámbito del Sistema
 <p></p>
 ## 3.1. Descripción de la industria y del cliente
+
+
 ## 3.2. Problema a resolver
+
+
 ## 3.3. Objetivos primarios
+
+
 ## 3.4. Objetivos secundarios
+
+
 ## 3.5. Restricciones o limitaciones del sistema
 
 # 4. Definiciones o Acrónimos
