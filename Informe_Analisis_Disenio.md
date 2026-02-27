@@ -10,12 +10,6 @@
 
 ---
 
-## Portada  
-
-*(Elaborada siguiendo los lineamientos del documento “Proyecto 1 Plantilla - Portada”)*  
-
----
-
 ## Tabla de Contenidos  
 
 1. Introducción  
