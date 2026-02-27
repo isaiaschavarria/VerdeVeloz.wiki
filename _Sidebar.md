@@ -1,3 +1,10 @@
 # Verde Veloz
-## Especificación de Requerimientos de Software
-[ERS](https://github.com/isaiaschavarria/VerdeVeloz/wiki/ERS)
+## Presentación
+### [Ficha Técnica] (https://github.com/isaiaschavarria/VerdeVeloz/wiki/Ficha_Tecnica)
+
+## Análisis
+### [Especificación de Requerimientos de Software](https://github.com/isaiaschavarria/VerdeVeloz/wiki/ERS)
+
+## Diseño
+### [Informe de Análisis y diseño](https://github.com/isaiaschavarria/VerdeVeloz/wiki/ERS)
+### [Informe de Análisis y diseño V2](https://github.com/isaiaschavarria/VerdeVeloz/wiki/ERS)
