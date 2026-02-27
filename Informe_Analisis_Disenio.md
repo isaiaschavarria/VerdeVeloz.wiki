@@ -1,12 +1,4 @@
-# Informe de Diseño de Software  
-**Proyecto 1 – Plantilla Informe de Diseño de Software**  
-
-**Código:** BISOFT_PL_IAS  
-**Equipo:** [Nombre del equipo]  
-**Última modificación:** [Fecha]  
-**Revisado por:** [Nombre]  
-**Aprobado por:** [Nombre]  
-**Versión:** 1.0  
+# Informe de Diseño de Software
 
 ---
 
@@ -58,7 +50,7 @@ El documento se divide en las siguientes secciones principales:
 
 # 2. Referencias  
 
-Las referencias se presentan en formato APA (7ª edición):
+Las referencias se presentan en formato APA:
 
 Beck, K. (2000). *Extreme programming explained: Embrace change*. Addison-Wesley.
 
@@ -76,25 +68,57 @@ World Wide Web Consortium (W3C). (2023). *HTML & CSS standards*. https://www.w3.
 
 La especificación de diseño contempla cuatro componentes principales:
 
-1. Diseño gráfico  
-2. Estructura de la aplicación  
-3. Estándares  
-4. Mapa de navegación  
+1. Diseño Técnico
+   - Arquitectura de la aplicación
+   - Modelo Base de Datos
+   - Modelo de Objetos (Clases)
+2. Diseño gráfico  
+3. Estructura de la aplicación  
+4. Estándares  
+5. Mapa de navegación  
 
 ---
+## 3.1 Diseño Técnico
 
-## 3.1 Diseño Gráfico  
+### 3.1.1 Arquitectura de la aplicación.
+Detalle de los componentes y conexiones de la aplicación.
+
+#### 3.1.1.1 Ejemplo Arquitectura
+
+La siguiente figura es con fines ilustratvos.
+
+![alt text](image-5.png)
+    
+### 3.1.2 Modelo de Base de Datos.
+
+Diagrama del modelo de base de datos, en caso de que este sea extenso, se puede dividir de acuerdo a los módulos del sistema.
+
+#### 3.1.2.1 Ejemplo diagrama Base de Datos
+La siguiente figura es con fines ilustratvos.
+
+![alt text](image-3.png)
+
+### 3.1.3 Modelo de Objetos.
+
+Modelo de clases y relaciones entre clases, para demostrar el modelado del problema de negocio a resolver. Excluir del modelo clases como controllers o clases internas de la aplicación que no representan el modelo de negocio en sí.
+
+#### 3.1.3.1 Ejemplo de un modelo de objetos
+La siguiente figura es con fines ilustratvos.
+
+![alt text](image-4.png)
+
+## 3.2 Diseño Gráfico  
 
 En esta sección se definen los lineamientos visuales del sistema.
 
-### 3.1.1 Paleta de Colores  
+### 3.2.1 Paleta de Colores  
 
 - Color primario: [#XXXXXX]  
 - Color secundario: [#XXXXXX]  
 - Color de acento: [#XXXXXX]  
 - Fondo principal: [#XXXXXX]  
 
-### 3.1.2 Tipografía  
+### 3.2.2 Tipografía  
 
 - Fuente principal: [Nombre de la fuente]  
 - Fuente secundaria: [Nombre de la fuente]  
@@ -104,7 +128,7 @@ En esta sección se definen los lineamientos visuales del sistema.
   - H2: 24px  
   - H3: 20px  
 
-### 3.1.3 Imágenes y Recursos  
+### 3.2.3 Imágenes y Recursos  
 
 - Formatos permitidos: `.png`, `.jpg`, `.svg`  
 - Tamaño máximo recomendado: 500KB  
@@ -113,16 +137,16 @@ En esta sección se definen los lineamientos visuales del sistema.
 
 ---
 
-## 3.2 Estructura de la Aplicación  
+## 3.3 Estructura de la Aplicación  
 
 Se define el estándar para la organización del proyecto.
 
-### 3.2.1 Estructura de Carpetas  
+### 3.3.1 Estructura de Carpetas  
 
 ![alt text](image.png)
 
 
-### 3.2.2 Convenciones Generales  
+### 3.3.2 Convenciones Generales  
 
 - Separación clara entre lógica (JS), estructura (HTML) y presentación (CSS).  
 - Modularización del código JavaScript.  
@@ -130,20 +154,20 @@ Se define el estándar para la organización del proyecto.
 
 ---
 
-## 3.3 Mapa de Navegación  
+## 3.4 Mapa de Navegación  
 
 El mapa de navegación representa gráficamente las páginas del sistema y el flujo entre ellas.
 
-### 3.3.1 Descripción  
+### 3.4.1 Descripción  
 
 El diagrama debe incluir:
 
 - Página principal (Home)  
 - Páginas secundarias  
 - Flujo de navegación entre páginas  
-- Accesos según tipo de usuario  
+- Accesos según tipo de usuario (Si es necesario)
 
-### 3.3.2 Herramientas sugeridas  
+### 3.4.2 Herramientas sugeridas  
 
 - https://slickplan.com/sitemap  
 - https://writemaps.com/  
@@ -151,15 +175,15 @@ El diagrama debe incluir:
 
 ---
 
-## 3.4 Wireframes  
+## 3.5 Wireframes  
 
 En esta sección se presentan los wireframes correspondientes a cada página identificada en el mapa de navegación.
 
-### 3.4.1 Definición  
+### 3.5.1 Definición  
 
 Un wireframe representa la estructura visual básica de una página HTML sin diseño gráfico detallado.
 
-### 3.4.2 Consideraciones  
+### 3.5.2 Consideraciones  
 
 - Cada wireframe corresponde a una funcionalidad.  
 - Cada funcionalidad responde a un tipo de usuario específico.  
@@ -167,13 +191,17 @@ Un wireframe representa la estructura visual básica de una página HTML sin dis
 
 Se deben incluir imágenes o diagramas de cada página propuesta.
 
+### 3.5.3 Ejemplo Wireframe
+
+![alt text](image-1.png)
+
 ---
 
-## 3.5 Estándares  
+## 3.6 Estándares  
 
 En esta sección se establecen los estándares de nomenclatura y codificación para HTML, CSS y JavaScript.
 
-### 3.5.1 Estándares CSS  
+### 3.6.1 Estándares CSS  
 
 - Uso de clases en formato camelCase o kebab-case.  
 - Evitar estilos en línea.  
@@ -185,12 +213,12 @@ Ejemplos:
 - `.txtInputNombre`  
 - `.chkCatalogo`  
 
-### 3.5.2 Estándares JavaScript  
+### 3.6.2 Estándares JavaScript  
 
 #### Funciones  
 
 - Formato camelCase.  
-- Verbos descriptivos.  
+- Verbos descriptivos para nombrar funciones.  
 
 Ejemplo:
 
@@ -208,38 +236,38 @@ Ejemplo:
 - Separados por funcionalidad  
 - Ejemplo: `usuario.js`, `catalogo.js`  
 
-### 3.5.3 Estándares HTML  
+### 3.6.3 Estándares HTML  
 
 #### Nomenclatura de Páginas  
 
 - Minúsculas  
 - Sin espacios  
-- Separación con guiones  
+- Separación con guiones o linea baja 
 
 Ejemplo:
 
 - `index.html`  
 - `registro-usuario.html`  
+- `registro_usuario.html`  
 
 ---
+
 
 # 4. Anexos  
 
 ---
 
+Utilice las siguientes tablas como guías, de acuerdo a la confiroación de su grupo, para asignar responsables de velar por el cumplimiento de las tareas de acuerdo a los roles.
+
 ## 4.1 División del Documento – Grupo de 4  
 
 | Apartado | Responsable |
 |----------|------------|
-| Diseño Gráfico | [Nombre] |
-| Wireframes o Mockups | [Nombre] |
-| Coordinación | [Nombre] |
-| Estructura de la Aplicación | [Nombre] |
-| Soporte | [Nombre] |
-| Mapa de Navegación | [Nombre] |
-| Calidad | [Nombre] |
-| Estándares | [Nombre] |
-| Desarrollo | [Nombre] |
+| Diseño Gráfico | Coordinación |
+| Wireframes o Mockups | Coordinación |
+| Estructura de la Aplicación | Soporte |
+| Mapa de Navegación | Calidad |
+| Estándares | Desarrollo |
 
 ---
 
