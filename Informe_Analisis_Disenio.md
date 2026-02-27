@@ -118,3 +118,163 @@ En esta sección se definen los lineamientos visuales del sistema.
 Se define el estándar para la organización del proyecto.
 
 ### 3.2.1 Estructura de Carpetas  
+
+![alt text](image.png)
+
+
+### 3.2.2 Convenciones Generales  
+
+- Separación clara entre lógica (JS), estructura (HTML) y presentación (CSS).  
+- Modularización del código JavaScript.  
+- Uso de nombres descriptivos y consistentes.  
+
+---
+
+## 3.3 Mapa de Navegación  
+
+El mapa de navegación representa gráficamente las páginas del sistema y el flujo entre ellas.
+
+### 3.3.1 Descripción  
+
+El diagrama debe incluir:
+
+- Página principal (Home)  
+- Páginas secundarias  
+- Flujo de navegación entre páginas  
+- Accesos según tipo de usuario  
+
+### 3.3.2 Herramientas sugeridas  
+
+- https://slickplan.com/sitemap  
+- https://writemaps.com/  
+- https://octopus.do  
+
+---
+
+## 3.4 Wireframes  
+
+En esta sección se presentan los wireframes correspondientes a cada página identificada en el mapa de navegación.
+
+### 3.4.1 Definición  
+
+Un wireframe representa la estructura visual básica de una página HTML sin diseño gráfico detallado.
+
+### 3.4.2 Consideraciones  
+
+- Cada wireframe corresponde a una funcionalidad.  
+- Cada funcionalidad responde a un tipo de usuario específico.  
+- Cada wireframe representa una página HTML distinta.  
+
+Se deben incluir imágenes o diagramas de cada página propuesta.
+
+---
+
+## 3.5 Estándares  
+
+En esta sección se establecen los estándares de nomenclatura y codificación para HTML, CSS y JavaScript.
+
+### 3.5.1 Estándares CSS  
+
+- Uso de clases en formato camelCase o kebab-case.  
+- Evitar estilos en línea.  
+- Separación por componentes.  
+
+Ejemplos:
+
+- `.btnEnviar`  
+- `.txtInputNombre`  
+- `.chkCatalogo`  
+
+### 3.5.2 Estándares JavaScript  
+
+#### Funciones  
+
+- Formato camelCase.  
+- Verbos descriptivos.  
+
+Ejemplo:
+
+- `obtenerDatosUsuario()`
+
+#### Variables  
+
+- camelCase  
+- Nombres descriptivos  
+- Evitar abreviaturas ambiguas  
+
+#### Archivos JS  
+
+- Nombre en minúscula  
+- Separados por funcionalidad  
+- Ejemplo: `usuario.js`, `catalogo.js`  
+
+### 3.5.3 Estándares HTML  
+
+#### Nomenclatura de Páginas  
+
+- Minúsculas  
+- Sin espacios  
+- Separación con guiones  
+
+Ejemplo:
+
+- `index.html`  
+- `registro-usuario.html`  
+
+---
+
+# 4. Anexos  
+
+---
+
+## 4.1 División del Documento – Grupo de 4  
+
+| Apartado | Responsable |
+|----------|------------|
+| Diseño Gráfico | [Nombre] |
+| Wireframes o Mockups | [Nombre] |
+| Coordinación | [Nombre] |
+| Estructura de la Aplicación | [Nombre] |
+| Soporte | [Nombre] |
+| Mapa de Navegación | [Nombre] |
+| Calidad | [Nombre] |
+| Estándares | [Nombre] |
+| Desarrollo | [Nombre] |
+
+---
+
+## 4.2 División del Documento – Grupo de 5  
+
+| Apartado | Responsable |
+|----------|------------|
+| Wireframes o Mockups | Coordinación |
+| Diseño Gráfico | Soporte |
+| Estándares | Desarrollo |
+| Estructura de la Aplicación | Calidad 2 |
+| Mapa de Navegación | Calidad 1 |
+
+---
+
+## 4.3 División del Documento – Grupo de 6  
+
+| Apartado | Responsable |
+|----------|------------|
+| Estándares | Coordinación |
+| Mapa de Navegación | Soporte 1 |
+| Desarrollo | Soporte 2 |
+| Estructura de la Aplicación | Calidad 2 |
+| Diseño Gráfico | Calidad 1 |
+
+---
+
+# Referencias  
+
+Beck, K. (2000). *Extreme programming explained: Embrace change*. Addison-Wesley.  
+
+Gamma, E., Helm, R., Johnson, R., & Vlissides, J. (1994). *Design patterns: Elements of reusable object-oriented software*. Addison-Wesley.  
+
+Pressman, R. S., & Maxim, B. R. (2020). *Software engineering: A practitioner’s approach* (9th ed.). McGraw-Hill.  
+
+Sommerville, I. (2016). *Software engineering* (10th ed.). Pearson.  
+
+World Wide Web Consortium (W3C). (2023). *HTML & CSS standards*. https://www.w3.org/  
