@@ -1,6 +1,6 @@
 # Verde Veloz
 ## Presentación
-### [Ficha Técnica] (https://github.com/isaiaschavarria/VerdeVeloz/wiki/Ficha_Tecnica)
+### [Ficha Técnica](https://github.com/isaiaschavarria/VerdeVeloz/wiki/Ficha_Tecnica)
 
 ## Análisis
 ### [Especificación de Requerimientos de Software](https://github.com/isaiaschavarria/VerdeVeloz/wiki/ERS)
