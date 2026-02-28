@@ -87,7 +87,7 @@ Detalle de los componentes y conexiones de la aplicación.
 
 La siguiente figura es con fines ilustratvos.
 
-![alt text](image-5.png)
+![alt text](image-7.png)
     
 ### 3.1.2 Modelo de Base de Datos.
 
