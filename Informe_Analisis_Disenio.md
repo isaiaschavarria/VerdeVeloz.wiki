@@ -143,6 +143,8 @@ Se define el estándar para la organización del proyecto.
 
 ### 3.3.1 Estructura de Carpetas  
 
+La siguiente figura es con fines ilustratvos.
+
 ![alt text](image.png)
 
 
@@ -175,6 +177,12 @@ El diagrama debe incluir:
 
 ---
 
+#### 3.4.2 Ejemplo Mapa Navegación
+
+La siguiente figura es con fines ilustratvos.
+
+![alt text](image-6.png)
+
 ## 3.5 Wireframes  
 
 En esta sección se presentan los wireframes correspondientes a cada página identificada en el mapa de navegación.
@@ -192,6 +200,8 @@ Un wireframe representa la estructura visual básica de una página HTML sin dis
 Se deben incluir imágenes o diagramas de cada página propuesta.
 
 ### 3.5.3 Ejemplo Wireframe
+
+La siguiente figura es con fines ilustratvos.
 
 ![alt text](image-1.png)
 
