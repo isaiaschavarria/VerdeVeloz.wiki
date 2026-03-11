@@ -1,7 +1,7 @@
 # Informe de Diseño de Software
 
 ---
-## _ Tabla 1_
+## _Tabla 1_
 ## Tabla de Contenidos  
 
 ```python
