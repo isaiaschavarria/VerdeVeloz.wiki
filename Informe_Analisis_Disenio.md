@@ -1,7 +1,7 @@
 # Informe de Diseño de Software
 
 ---
-
+# Tabla 1
 ## Tabla de Contenidos  
 
 1. Introducción  
