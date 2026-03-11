@@ -1,8 +1,13 @@
 # Informe de Diseño de Software
 
 ---
-# Tabla 1
+## _ Tabla 1_
 ## Tabla de Contenidos  
+
+```python
+def metodo()
+
+```
 
 1. Introducción  
 2. Referencias  
