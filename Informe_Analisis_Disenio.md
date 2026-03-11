@@ -25,7 +25,8 @@ def metodo()
 
 ## 1.1 Propósito  
 
-El presente documento tiene como propósito describir de manera detallada el diseño del sistema propuesto, incluyendo su estructura, estándares técnicos, diseño gráfico y navegación. Este informe servirá como guía para el desarrollo, implementación y mantenimiento del software.
+<p>El presente documento tiene como propósito describir de manera detallada el diseño del sistema propuesto, incluyendo su estructura, estándares técnicos, diseño gráfico y navegación. Este informe servirá como guía para el desarrollo, implementación y mantenimiento del software.
+</p>
 
 ## 1.2 Antecedentes  
 
